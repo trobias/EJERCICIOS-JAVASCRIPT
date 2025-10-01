@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Do/While - Suma hasta 9999</title>
+</head>
+<body>
+  <script>
+    let suma = 0;
+    let valor;
+    do {
+      valor = parseInt(prompt("Ingrese un valor (9999 para terminar):"), 10);
+      if (valor !== 9999 && !isNaN(valor)) {
+        suma += valor;
+      }
+    } while (valor !== 9999);
+
+    document.write("El valor acumulado es: " + suma + "<br>");
+    if (suma === 0) {
+      document.write("El valor es cero");
+    } else if (suma > 0) {
+      document.write("El valor es mayor que cero");
+    } else {
+      document.write("El valor es menor que cero");
+    }
+  </script>
+</body>
+</html>

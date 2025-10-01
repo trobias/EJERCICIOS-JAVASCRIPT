@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Clase Date - Formateada</title>
+</head>
+<body>
+  <script>
+    function obtenerFechaFormateada() {
+      let fecha = new Date();
+      let diasSemana = ["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+      let meses = ["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"];
+      let diaSemana = diasSemana[fecha.getDay()];
+      let dia = fecha.getDate();
+      let mes = meses[fecha.getMonth()];
+      let anio = fecha.getFullYear();
+      return "Hoy es " + diaSemana + " " + dia + " de " + mes + " de " + anio;
+    }
+    document.write(obtenerFechaFormateada());
+  </script>
+</body>
+</html>
